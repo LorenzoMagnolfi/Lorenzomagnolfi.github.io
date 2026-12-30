@@ -11,7 +11,7 @@ I am an Associate Professor of Economics at the Ohio State University, previousl
 
 I do research in *empirical industrial organization* and *econometrics of games*: see my [research statement](files/research_statement.pdf) (updated: September, 2025) for a description of my research agenda. 
 
-Here is my [CV](files/cv_magnolfi.pdf) (updated: September, 2026).
+Here is my [CV](files/cv_magnolfi.pdf) (updated December 2026).
 
 ## Published Papers
 
