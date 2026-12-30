@@ -54,7 +54,7 @@ Here is my [CV](files/cv_magnolfi.pdf) (updated: September, 2026).
 3. **Testing Information Ordering for Strategic Agents** (with [S. Han](https://sukjinhan.com/info-1) and [H. Kaido](https://people.bu.edu/hkaido/))  
    R&R at ***Journal of Econometrics*** [[arXiv]](https://arxiv.org/abs/2402.19425)
 
-4. [**Market Counterfactuals with Nonparametric Supply: An ML/AI Approach**](/files/papers/PredictingCounterfactualsMLAI_CCMS_52026.pdf) 🆕 (with [H. Chiang](https://sites.google.com/view/haroldchiang/home), [J. Collison](https://jackcollison.github.io/), and [C. Sullivan](https://sites.google.com/view/christopher-sullivan)) 
+4. [**Market Counterfactuals with Flexible Supply: An ML/AI Approach**](/files/papers/MarketCounterfactuals_CCMS_Dec2026.pdf) 🆕 (with [H. Chiang](https://sites.google.com/view/haroldchiang/home), [J. Collison](https://jackcollison.github.io/), and [C. Sullivan](https://sites.google.com/view/christopher-sullivan))<br>
 📄[Extended abstract](https://dl.acm.org/doi/10.1145/3736252.3742649) in *Proceedings of the 26th ACM Conference on Economics and Computation* [**EC'25**]  
 
 5. [**Learning Firm Conduct: Pass-Through as a Foundation for Instrument Relevance**](/files/papers/LearningFirmConduct.pdf) (with [A. Dearing](https://business.cornell.edu/faculty-research/faculty/aed237/), [D. Quint](https://users.ssc.wisc.edu/~dquint/), [C. Sullivan](https://sites.google.com/view/christopher-sullivan), and [S. Waldfogel](https://www.swaldfogel.com/)) [NBER Working Paper [#32863](https://www.nber.org/papers/w32863)] <br>
