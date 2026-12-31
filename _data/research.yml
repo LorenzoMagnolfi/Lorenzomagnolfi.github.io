@@ -30,9 +30,12 @@
       pdf: /files/papers/ConductAndScale_DMQSS_Mar2026.pdf
       status: Conditionally accepted at
       journal: American Economic Review
-      summary: We estimate how changes in production affect automakers’ costs. In our model, tariffs on
-        imported cars alone cause prices of US-assembled cars to fall slightly. Extending the tariffs
-        to imported parts reverses that effect.
+      summary: >-
+        We develop a procedure for testing competing models of firm conduct when marginal costs
+        vary with output. In the US automobile market, the data favor Cournot competition with
+        economies of scale. In our 2018 counterfactuals, prices of US-assembled cars fall by 1.0%
+        under a 25% tariff on imported cars alone and rise by 6.6% under tariffs on both cars and
+        parts.
 
     - title: Testing Information Ordering for Strategic Agents
       authors:
@@ -44,9 +47,10 @@
       status: Revise and resubmit at
       journal: Journal of Econometrics
       summary: >-
-        How much do firms know about their rivals? We test whether firms have at least as much
-        information as a proposed model assumes. In US airline markets, we reject the hypothesis
-        that hub carriers enjoy privileged information, particularly in large, competitive markets.
+        We test whether players in a game have at least as much information as a proposed model
+        assumes. Using data on entry in US airline markets, we reject the hypothesis that hub
+        carriers observe all their rivals’ payoff shocks. Our test leaves open the possibility that
+        they observe some of these shocks.
 
     - title: 'Market Counterfactuals with Flexible Supply: An ML/AI Approach'
       authors:
@@ -58,9 +62,12 @@
       links:
         - label: EC ’25 extended abstract
           url: https://dl.acm.org/doi/10.1145/3736252.3742649
-      summary: We use machine learning to predict how prices respond to changes in market structure. Across
-        five US airline mergers, our model cuts average price prediction error by more than three quarters
-        relative to standard Bertrand–Nash models.
+      summary: >-
+        We develop a machine learning approach to market counterfactuals, including mergers, tax
+        changes, cost shocks, and product regulation. We model markups and marginal costs jointly,
+        without specifying how firms compete or how marginal costs vary with output. Across five US
+        airline mergers, the mean absolute error in predicted price changes is 1.02 percentage
+        points, compared with 4.72 under Bertrand pricing with constant marginal costs.
 
     - title: 'Learning Firm Conduct: Pass-Through as a Foundation for Instrument Relevance'
       authors:
@@ -77,10 +84,10 @@
         url: /files/papers/FalsifyingFirmConduct.pdf
         authors: Daniel Quint, Christopher Sullivan and Sarah Waldfogel
       summary: >-
-        We show how predictions about the way firms pass costs through to prices can guide the
-        choice of instruments for testing models of competition. In Washington’s cannabis market,
-        the data favor a simple rule of pricing at twice marginal cost over Bertrand–Nash pricing.
-        The choice changes how much revenue we predict a tax increase will raise.
+        When can an instrument distinguish competing models of firm conduct? We show how the answer
+        depends on the models’ predictions for cost pass-through. To study how tax rates affect
+        revenue in Washington’s cannabis market, we use variation in ad valorem taxes. We reject
+        Bertrand pricing in favor of a simple rule in which retailers charge twice marginal cost.
 
     - title: 'Explaining Delaware’s Dominance: Firm Heterogeneity and Demand for Legal Flexibility'
       authors:
@@ -89,10 +96,11 @@
         label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5507918
       summary: >-
-        Why do so many US public companies incorporate in Delaware? We study which firms value the
-        flexibility of Delaware’s corporate law. Firms with more institutional ownership are more
-        likely to choose Delaware when they go public, while exposure to takeovers predicts which
-        firms move there later.
+        Why did Delaware become the dominant state of incorporation for US public firms? In our
+        model, firms value flexible legal standards when the appropriate balance of power between
+        managers and shareholders depends on circumstances. We find that rising institutional
+        ownership and acquisition activity can account for Delaware’s gain in market share between
+        1980 and 2010.
 
     - title: 'Platform Switching Policies under Collusion: Unintended Consequences for Digital Platforms'
       authors:
@@ -101,9 +109,10 @@
         - Christopher Sullivan
       pdf: /files/papers/PlatformCollusion.pdf
       summary: >-
-        Making it easier to switch platforms generally benefits consumers when platforms compete.
-        We show how collusion can reverse that prediction. In particular, making it easier for
-        sellers to use both platforms can leave buyers and sellers worse off.
+        We study policies that lower the cost of switching between platforms. We consider both
+        platforms that set transaction prices and platforms that charge fees. In our simulations
+        with price-setting platforms, reducing sellers’ switching costs benefits buyers under
+        competition. Under collusion, the same policy can reduce both buyer and seller surplus.
 
     - title: An Equilibrium Model of Rollover Lotteries
       authors:
@@ -111,9 +120,10 @@
         - Lones Smith
       pdf: /files/papers/Rollover.pdf
       summary: >-
-        When a jackpot rolls over, a ticket costs the same but offers a larger potential prize. We
-        use these changes to estimate demand for Powerball tickets. A model in which buyers value
-        the thrill of playing and are nearly risk neutral fits ticket sales closely.
+        We model the expected monetary loss on a lottery ticket as the price buyers pay for the
+        thrill of playing. As the jackpot rolls over, changes in this price allow us to trace out
+        demand for Powerball tickets. Even small departures from risk neutrality imply sales far
+        from those we observe.
 
     - title: Political Connections and Market Structure
       authors:
@@ -122,9 +132,10 @@
       status: Public Utility Research Prize, IIOC 2017
       note: Resting, for now
       summary: >-
-        We study how political ties influence which supermarkets open in Italian towns. Consumers
-        lose when connections block rivals from entering. They can gain when connections help a
-        retailer overcome regulatory barriers and open a store that would otherwise stay out.
+        We study how political connections affect supermarket entry in Italy. Connections can
+        affect both firms’ profits from entry and what they know about their rivals. We find that
+        consumers lose where political ties deter competitors, but can gain where those ties help a
+        supermarket chain overcome regulatory barriers to entry.
 
 - id: published-papers
   label: Publications
@@ -145,10 +156,10 @@
         - label: Video
           url: https://youtu.be/O4qBSvh3SUU
       summary: >-
-        Do supermarkets owned by their customers charge lower prices than a profit-maximizing firm
-        would? We find little evidence that Italian consumer cooperatives do. Even a modest weight
-        on customers’ welfare in pricing decisions could generate benefits comparable to the
-        regulatory advantages cooperatives receive.
+        Do consumer cooperatives put weight on their customers’ welfare when setting prices? For
+        Coop, Italy’s largest supermarket group, our tests favor profit maximization over several
+        models in which Coop trades off profits against consumer welfare. Even a modest weight on
+        consumer welfare would yield gains comparable to Coop’s regulatory advantages.
 
     - title: Triplet Embeddings for Demand Estimation
       authors:
@@ -165,10 +176,10 @@
         - label: EC ’22 extended abstract
           url: https://dl.acm.org/doi/10.1145/3490486.3538282
       summary: >-
-        We ask people which of two products is more similar to a third. Their answers let us map
-        how consumers perceive differences between products. For breakfast cereals, using this map
-        improves the fit of demand models and produces more plausible predictions about which
-        cereals shoppers substitute for one another.
+        How can we estimate demand when product characteristics are hard to measure? We ask survey
+        respondents which of two products is more similar to a third. We use their answers to
+        measure distances between products. For breakfast cereals, incorporating these distances
+        improves model fit and yields more plausible substitution patterns.
 
     - title: Testing Firm Conduct
       authors:
@@ -183,10 +194,10 @@
       year: 2024
       month: July
       summary: >-
-        Can the data distinguish competing models of how firms set prices? We develop a diagnostic
-        for weak instruments in tests of firm conduct. In an application to manufacturers and
-        retailers, some common instruments have little power, while stronger ones support the model
-        in which manufacturers set retail prices.
+        We study how to test competing models of firm conduct when all of them may be misspecified.
+        We develop a diagnostic for whether weak instruments distort the size or limit the power of
+        the Rivers–Vuong test. In the yogurt market, all the strong instruments we consider favor a
+        model in which manufacturers set retail prices.
 
     - title: The Rise of Urgent Care Centers
       authors:
@@ -201,10 +212,10 @@
       year: 2024
       month: May
       summary: >-
-        Where do urgent care centers open, and what does that mean for access to care? We find that
-        the presence of a hospital discourages entry. Yet urgent care centers are just as likely to
-        enter traditionally underserved markets as other markets, suggesting that they can help
-        expand access.
+        Do urgent care centers compete with hospitals, and do they expand access to care? We model
+        how the presence of each type of provider affects entry by the other. We find that urgent
+        care centers compete with hospitals for less intensive care and expand access for
+        underserved populations.
 
     - title: Estimation of Discrete Games with Weak Assumptions on Information
       authors:
@@ -219,10 +230,10 @@
       note: Featured Article · Young Economists’ Essay Award (EARIE 2016) · Young Economist Prize (JEI
         2016)
       summary: >-
-        We show how to estimate a game when each player knows their own payoffs but the researcher
-        knows little about what players know about one another. In Italian grocery markets,
-        allowing for this uncertainty changes our estimates of how large shopping malls affect
-        local supermarkets.
+        We study how to estimate discrete games when players know their own payoffs but the
+        researcher does not know what else they observe. Using Bayes correlated equilibrium, we
+        characterize the full set of parameter values consistent with observed play. We apply the
+        method to study how large shopping malls affect supermarket entry in Italy.
 
     - title: Differentiated-Products Cournot Attributes Higher Markups Than Bertrand-Nash
       authors:
@@ -237,10 +248,10 @@
       year: 2022
       month: October
       summary: >-
-        How much of a product’s price is a markup when costs are unobserved? For differentiated
-        products that are substitutes, we show that the same data imply higher markups and lower
-        marginal costs under Cournot quantity competition than under Bertrand–Nash price
-        competition.
+        How do the markups we infer from a given demand system, prices, and market shares depend on
+        how firms compete? We show that Cournot quantity competition implies higher markups and
+        lower marginal costs than Bertrand price competition when demand slopes down and all
+        products, including the outside option, are gross substitutes.
 
     - title: A Comparison of Testing and Estimation of Firm Conduct
       authors:
@@ -253,10 +264,10 @@
       year: 2022
       month: March
       summary: >-
-        We compare two ways to learn how firms compete. Testing a set of models suggested by theory
-        requires less from the instruments than estimating conduct directly. When the models are
-        imperfect, the advantage of testing depends on how closely any candidate approximates
-        firms’ actual behavior.
+        We compare testing two models of firm conduct with estimating a parameter that nests both.
+        An instrument may distinguish the two models even when it fails to identify that parameter.
+        When both models are misspecified, the relative performance of testing depends on how well
+        the better of the two approximates actual conduct.
 
     - title: Regulatory Competition and the Market for Corporate Law
       authors:
@@ -272,10 +283,10 @@
         - label: Harvard Law School Forum
           url: https://corpgov.law.harvard.edu/2015/12/28/regulatory-competition-and-the-market-for-corporate-law/
       summary: >-
-        Does competition for corporate charters push states to favor managers? We use firms’
-        incorporation decisions to estimate demand for different legal protections. Small firms
-        explain Nevada’s gains, but most firms dislike strong protections for managers. Our model
-        predicts that Delaware would lose market share by adopting similar rules.
+        We estimate how firms choose where to incorporate, allowing for inertia in that choice.
+        Most firms dislike laws that protect managers from takeovers or personal liability. Small
+        firms’ preferences, however, explain Nevada’s rising market share. We find that adopting
+        similar protections would cost Delaware both market share and revenue.
 
 - id: work-in-progress
   label: Work in progress
@@ -288,9 +299,10 @@
         - Ivan Gufler
         - Niccolò Lomys
       summary: >-
-        What can we learn about firms’ costs and incentives when algorithms compete repeatedly? We
-        study how to use observed prices or quantities to narrow down the range of plausible
-        economic models without specifying the learning algorithm each firm uses.
+        We use observed action frequencies to bound payoffs in repeated games without specifying
+        which equilibrium firms play. The key restriction is that a firm’s gain from deviating
+        today cannot exceed what it stands to lose in the future. We apply the method to
+        algorithmic pricing.
 
     - title: Intermediaries and Market Competition in Health Insurance
       authors:
@@ -299,9 +311,10 @@
         - Christopher Sullivan
         - Pietro Tebaldi
       summary: >-
-        We study how intermediaries shape competition among health insurers. We ask how the
-        commissions insurers pay affect which intermediaries enter a market and which plans
-        consumers ultimately choose.
+        How do health insurance intermediaries affect competition among insurers? We study how
+        consumers in California’s marketplace choose whether to enroll on their own, through a
+        private agent, or with a public assister. We examine how these choices affect which plans
+        consumers buy and the premiums insurers set.
 
     - title: 'Measuring Substitution in Attention Markets: The Case of Mobile Apps'
       authors:
@@ -309,9 +322,9 @@
         - Alan Sorensen
         - Henry Ziao Zhao
       summary: >-
-        When an app goes down, where do its users spend their time? We use outages to measure how
-        people shift their attention across mobile apps and to identify which apps compete most
-        closely for users’ time.
+        Which apps compete for users’ time? We use outages to measure how much of each minute lost
+        on one app shifts to each alternative. We then ask how well measures of app similarity
+        predict these patterns of substitution beyond the outages we observe.
 
 - id: software
   label: Software
