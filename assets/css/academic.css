@@ -78,6 +78,7 @@ button {
 }
 .top nav {
   display: flex;
+  margin-left: auto;
   align-items: stretch;
   gap: clamp(1.125rem, 3.6vw, 2.5rem);
   font: 500 0.875rem/1.35 var(--ui);
@@ -106,28 +107,12 @@ button {
   height: 2px;
   background: var(--accent);
 }
-.brand {
+.signature {
   display: inline-flex;
   align-items: center;
-  gap: 18px;
-  min-width: 44px;
-  text-decoration: none;
-}
-.brand:hover {
-  text-decoration: none;
-}
-.monogram {
-  font: 550 1.9375rem/1 var(--serif);
-  letter-spacing: -0.11em;
-  margin-left: -1px;
-  padding-right: 3px;
-}
-.signature {
-  font: 500 1.25rem/1 var(--serif);
+  font: 500 1.25rem/1.1 var(--serif);
   letter-spacing: -0.035em;
   color: var(--ink);
-  border-left: 1px solid var(--hair);
-  padding: 3px 0 3px 1.125rem;
 }
 
 /* Profile */
@@ -357,6 +342,9 @@ h3 a {
   grid-template-columns: 48px minmax(0, 1fr) auto;
   column-gap: 20px;
 }
+.dated .summary {
+  grid-column: 2/-1;
+}
 .research-group h3 {
   font-size: clamp(1.25rem, 2.2vw, 1.5rem);
 }
@@ -524,11 +512,12 @@ footer a {
     font-size: 0.875rem;
     gap: 18px;
   }
-  .top .monogram {
-    font-size: 26px;
+  .signature {
+    font-size: 1.0625rem;
   }
-  .top .signature {
-    display: none;
+  .top nav:only-child {
+    margin-inline: auto;
+    gap: 2rem;
   }
   .intro {
     grid-template-columns: 23% 1fr;

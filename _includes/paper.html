@@ -34,7 +34,7 @@
         <a href="{{ url | relative_url | escape }}" target="_blank" rel="noopener" aria-label="{{ label }} for {{ paper.title | escape }}">{{ label }}</a>
       {% endif %}
       {% if paper.summary %}
-        <button type="button" aria-controls="summary-{{ paper.title | slugify }}" aria-expanded="false" hidden>Summary</button>
+        <button type="button" aria-label="Summary of {{ paper.title | escape }}" aria-controls="summary-{{ paper.title | slugify }}" aria-expanded="false" hidden>Summary</button>
       {% endif %}
     </div>
   {% endif %}

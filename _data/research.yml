@@ -43,6 +43,10 @@
         url: https://arxiv.org/abs/2402.19425
       status: Revise and resubmit at
       journal: Journal of Econometrics
+      summary: >-
+        How much do firms know about their rivals? We test whether firms have at least as much
+        information as a proposed model assumes. In US airline markets, we reject the hypothesis
+        that hub carriers enjoy privileged information, particularly in large, competitive markets.
 
     - title: 'Market Counterfactuals with Flexible Supply: An ML/AI Approach'
       authors:
@@ -72,6 +76,11 @@
         title: Falsifying Models of Firm Conduct
         url: /files/papers/FalsifyingFirmConduct.pdf
         authors: Daniel Quint, Christopher Sullivan and Sarah Waldfogel
+      summary: >-
+        We show how predictions about the way firms pass costs through to prices can guide the
+        choice of instruments for testing models of competition. In Washington’s cannabis market,
+        the data favor a simple rule of pricing at twice marginal cost over Bertrand–Nash pricing.
+        The choice changes how much revenue we predict a tax increase will raise.
 
     - title: 'Explaining Delaware’s Dominance: Firm Heterogeneity and Demand for Legal Flexibility'
       authors:
@@ -79,6 +88,11 @@
       resource:
         label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5507918
+      summary: >-
+        Why do so many US public companies incorporate in Delaware? We study which firms value the
+        flexibility of Delaware’s corporate law. Firms with more institutional ownership are more
+        likely to choose Delaware when they go public, while exposure to takeovers predicts which
+        firms move there later.
 
     - title: 'Platform Switching Policies under Collusion: Unintended Consequences for Digital Platforms'
       authors:
@@ -86,12 +100,20 @@
         - Daniel Quint
         - Christopher Sullivan
       pdf: /files/papers/PlatformCollusion.pdf
+      summary: >-
+        Making it easier to switch platforms generally benefits consumers when platforms compete.
+        We show how collusion can reverse that prediction. In particular, making it easier for
+        sellers to use both platforms can leave buyers and sellers worse off.
 
     - title: An Equilibrium Model of Rollover Lotteries
       authors:
         - Giovanni Compiani
         - Lones Smith
       pdf: /files/papers/Rollover.pdf
+      summary: >-
+        When a jackpot rolls over, a ticket costs the same but offers a larger potential prize. We
+        use these changes to estimate demand for Powerball tickets. A model in which buyers value
+        the thrill of playing and are nearly risk neutral fits ticket sales closely.
 
     - title: Political Connections and Market Structure
       authors:
@@ -99,6 +121,10 @@
       pdf: /files/papers/PoliticalConnectionsMarketStructure.pdf
       status: Public Utility Research Prize, IIOC 2017
       note: Resting, for now
+      summary: >-
+        We study how political ties influence which supermarkets open in Italian towns. Consumers
+        lose when connections block rivals from entering. They can gain when connections help a
+        retailer overcome regulatory barriers and open a store that would otherwise stay out.
 
 - id: published-papers
   label: Publications
@@ -118,6 +144,11 @@
       links:
         - label: Video
           url: https://youtu.be/O4qBSvh3SUU
+      summary: >-
+        Do supermarkets owned by their customers charge lower prices than a profit-maximizing firm
+        would? We find little evidence that Italian consumer cooperatives do. Even a modest weight
+        on customers’ welfare in pricing decisions could generate benefits comparable to the
+        regulatory advantages cooperatives receive.
 
     - title: Triplet Embeddings for Demand Estimation
       authors:
@@ -133,6 +164,11 @@
       links:
         - label: EC ’22 extended abstract
           url: https://dl.acm.org/doi/10.1145/3490486.3538282
+      summary: >-
+        We ask people which of two products is more similar to a third. Their answers let us map
+        how consumers perceive differences between products. For breakfast cereals, using this map
+        improves the fit of demand models and produces more plausible predictions about which
+        cereals shoppers substitute for one another.
 
     - title: Testing Firm Conduct
       authors:
@@ -146,6 +182,11 @@
       journal: Quantitative Economics
       year: 2024
       month: July
+      summary: >-
+        Can the data distinguish competing models of how firms set prices? We develop a diagnostic
+        for weak instruments in tests of firm conduct. In an application to manufacturers and
+        retailers, some common instruments have little power, while stronger ones support the model
+        in which manufacturers set retail prices.
 
     - title: The Rise of Urgent Care Centers
       authors:
@@ -159,6 +200,11 @@
       journal: Journal of Political Economy Microeconomics
       year: 2024
       month: May
+      summary: >-
+        Where do urgent care centers open, and what does that mean for access to care? We find that
+        the presence of a hospital discourages entry. Yet urgent care centers are just as likely to
+        enter traditionally underserved markets as other markets, suggesting that they can help
+        expand access.
 
     - title: Estimation of Discrete Games with Weak Assumptions on Information
       authors:
@@ -172,6 +218,11 @@
       month: July
       note: Featured Article · Young Economists’ Essay Award (EARIE 2016) · Young Economist Prize (JEI
         2016)
+      summary: >-
+        We show how to estimate a game when each player knows their own payoffs but the researcher
+        knows little about what players know about one another. In Italian grocery markets,
+        allowing for this uncertainty changes our estimates of how large shopping malls affect
+        local supermarkets.
 
     - title: Differentiated-Products Cournot Attributes Higher Markups Than Bertrand-Nash
       authors:
@@ -185,6 +236,11 @@
       journal: Economics Letters
       year: 2022
       month: October
+      summary: >-
+        How much of a product’s price is a markup when costs are unobserved? For differentiated
+        products that are substitutes, we show that the same data imply higher markups and lower
+        marginal costs under Cournot quantity competition than under Bertrand–Nash price
+        competition.
 
     - title: A Comparison of Testing and Estimation of Firm Conduct
       authors:
@@ -196,6 +252,11 @@
       journal: Economics Letters
       year: 2022
       month: March
+      summary: >-
+        We compare two ways to learn how firms compete. Testing a set of models suggested by theory
+        requires less from the instruments than estimating conduct directly. When the models are
+        imperfect, the advantage of testing depends on how closely any candidate approximates
+        firms’ actual behavior.
 
     - title: Regulatory Competition and the Market for Corporate Law
       authors:
@@ -210,6 +271,11 @@
       links:
         - label: Harvard Law School Forum
           url: https://corpgov.law.harvard.edu/2015/12/28/regulatory-competition-and-the-market-for-corporate-law/
+      summary: >-
+        Does competition for corporate charters push states to favor managers? We use firms’
+        incorporation decisions to estimate demand for different legal protections. Small firms
+        explain Nevada’s gains, but most firms dislike strong protections for managers. Our model
+        predicts that Delaware would lose market share by adopting similar rules.
 
 - id: work-in-progress
   label: Work in progress
@@ -221,6 +287,10 @@
         - Cristina Gualdani
         - Ivan Gufler
         - Niccolò Lomys
+      summary: >-
+        What can we learn about firms’ costs and incentives when algorithms compete repeatedly? We
+        study how to use observed prices or quantities to narrow down the range of plausible
+        economic models without specifying the learning algorithm each firm uses.
 
     - title: Intermediaries and Market Competition in Health Insurance
       authors:
@@ -228,12 +298,20 @@
         - Honglin Li
         - Christopher Sullivan
         - Pietro Tebaldi
+      summary: >-
+        We study how intermediaries shape competition among health insurers. We ask how the
+        commissions insurers pay affect which intermediaries enter a market and which plans
+        consumers ultimately choose.
 
     - title: 'Measuring Substitution in Attention Markets: The Case of Mobile Apps'
       authors:
         - Jonathon McClure
         - Alan Sorensen
         - Henry Ziao Zhao
+      summary: >-
+        When an app goes down, where do its users spend their time? We use outages to measure how
+        people shift their attention across mobile apps and to identify which apps compete most
+        closely for users’ time.
 
 - id: software
   label: Software

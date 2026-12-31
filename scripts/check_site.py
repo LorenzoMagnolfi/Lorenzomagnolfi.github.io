@@ -45,6 +45,8 @@ def check(root):
         if path == "research/index.html":
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"
+            targets = page.values("aria-controls")
+            assert len(set(targets)) == len(targets) >= 20, "Missing or duplicate summary controls"
         print(f"Checked {path}")
 
 
