@@ -1,0 +1,55 @@
+name: Build redesign preview
+on:
+  push:
+    branches: ["redesign/papers-first"]
+
+# Produce a downloadable test build only. No Pages permissions or deployment.
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+        with:
+          ruby-version: "3.1"
+          bundler-cache: true
+      - name: Render preview without analytics
+        run: bundle exec jekyll build --baseurl ""
+        env:
+          JEKYLL_ENV: preview
+      - name: Check the rendered pages
+        run: python3 scripts/check_site.py _site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            _site/index.html
+            _site/research/index.html
+            _site/cv/index.html
+            _site/sitemap/index.html
+            _site/sitemap.xml
+            _site/terms/index.html
+            _site/404.html
+            _site/assets/css/academic.css
+            _site/assets/js/academic.js
+            _site/images/LMprofile.jpg
+            _site/images/favicon.svg
+            _site/images/apple-touch-icon-180x180.png
+            _site/files/cv_magnolfi.pdf
+            _site/files/research_statement.pdf
+            _site/files/papers/*.pdf
+            _site/about.html
+            _site/about/index.html
+            _site/resume*
+            _site/resume/index.html
+            _site/categories/index.html
+            _site/tags/index.html
+            _site/page-archive/index.html
+            _site/collection-archive/index.html
