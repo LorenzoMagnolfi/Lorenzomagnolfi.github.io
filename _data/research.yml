@@ -298,11 +298,6 @@
         - Cristina Gualdani
         - Ivan Gufler
         - Niccolò Lomys
-      summary: >-
-        We use observed action frequencies to bound payoffs in repeated games without specifying
-        which equilibrium firms play. The key restriction is that a firm’s gain from deviating
-        today cannot exceed what it stands to lose in the future. We apply the method to
-        algorithmic pricing.
 
     - title: Intermediaries and Market Competition in Health Insurance
       authors:
@@ -310,21 +305,12 @@
         - Honglin Li
         - Christopher Sullivan
         - Pietro Tebaldi
-      summary: >-
-        How do health insurance intermediaries affect competition among insurers? We study how
-        consumers in California’s marketplace choose whether to enroll on their own, through a
-        private agent, or with a public assister. We examine how these choices affect which plans
-        consumers buy and the premiums insurers set.
 
     - title: 'Measuring Substitution in Attention Markets: The Case of Mobile Apps'
       authors:
         - Jonathon McClure
         - Alan Sorensen
         - Henry Ziao Zhao
-      summary: >-
-        Which apps compete for users’ time? We use outages to measure how much of each minute lost
-        on one app shifts to each alternative. We then ask how well measures of app similarity
-        predict these patterns of substitution beyond the outages we observe.
 
 - id: software
   label: Software

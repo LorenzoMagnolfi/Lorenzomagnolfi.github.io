@@ -46,7 +46,19 @@ def check(root):
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"
             targets = page.values("aria-controls")
-            assert len(set(targets)) == len(targets) >= 20, "Missing or duplicate summary controls"
+            assert len(set(targets)) == len(targets), "Duplicate summary controls"
+            group = None
+            papers = summaries = 0
+            for tag, attrs in page.tags:
+                if tag == "section":
+                    group = attrs.get("id")
+                elif tag == "article" and group in {"working-papers", "published-papers"}:
+                    papers += 1
+                elif "summary" in attrs.get("class", "").split():
+                    assert group in {"working-papers", "published-papers"}, f"Unexpected summary in {group}"
+                    assert attrs["id"] in targets, "Summary missing its control"
+                    summaries += 1
+            assert len(targets) == summaries == papers >= 17, "Missing or unexpected summary controls"
         print(f"Checked {path}")
 
 
