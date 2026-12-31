@@ -14,5 +14,5 @@ redirect_from:
 - [Research]({{ '/research/' | relative_url }})
 {% for group in site.data.research %}  - [{{ group.label }}]({{ '/research/' | relative_url }}#{{ group.id }})
 {% endfor %}- [Curriculum vitae]({{ '/cv/' | relative_url }})
-- [Terms and privacy policy]({{ '/terms/' | relative_url }})
+- [Privacy]({{ '/privacy/' | relative_url }})
 - [XML sitemap]({{ '/sitemap.xml' | relative_url }})

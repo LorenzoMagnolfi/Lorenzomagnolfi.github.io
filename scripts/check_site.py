@@ -1,5 +1,6 @@
 """Smoke-test the rendered Jekyll site using only the Python standard library."""
 
+import json
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -10,10 +11,24 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.tags = []
+        self.structured = []
+        self.in_structured = False
         self.feed(path.read_text(encoding="utf-8"))
 
     def handle_starttag(self, tag, attrs):
-        self.tags.append((tag, dict(attrs)))
+        attrs = dict(attrs)
+        self.tags.append((tag, attrs))
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.structured.append("")
+            self.in_structured = True
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_structured = False
+
+    def handle_data(self, data):
+        if self.in_structured:
+            self.structured[-1] += data
 
     def values(self, attr):
         return [attrs[attr] for _, attrs in self.tags if attr in attrs]
@@ -21,7 +36,7 @@ class Page(HTMLParser):
 
 def check(root):
     for path in ["index.html", "research/index.html", "cv/index.html",
-                 "sitemap/index.html", "terms/index.html", "404.html"]:
+                 "sitemap/index.html", "privacy/index.html", "404.html"]:
         page = Page(root / path)
         ids = page.values("id")
         assert len(set(ids)) == len(ids), f"Duplicate ID on {path}"
@@ -40,8 +55,15 @@ def check(root):
             if target.is_dir():
                 target = target / "index.html"
             assert target.is_file(), f"Broken link {link} on {path}"
+        previews = [a["content"] for _, a in page.tags if a.get("property") == "og:image"]
+        assert len(previews) == 1, f"Expected one preview image on {path}"
+        image = root / unquote(urlsplit(previews[0]).path).lstrip("/")
+        assert image.is_file(), f"Missing preview image {previews[0]} on {path}"
+        for block in page.structured:
+            json.loads(block)  # raises if the structured data is not valid JSON
         if path == "index.html":
             assert sum(t == "article" for t, _ in page.tags) == 3, "Expected three featured papers"
+            assert len(page.structured) == 1, "Expected structured data on the homepage"
         if path == "research/index.html":
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"
@@ -60,6 +82,7 @@ def check(root):
                     summaries += 1
             assert len(targets) == summaries == papers >= 17, "Missing or unexpected summary controls"
         print(f"Checked {path}")
+    assert (root / "terms/index.html").is_file(), "Missing redirect from the old /terms/ address"
 
 
 if __name__ == "__main__":

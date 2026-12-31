@@ -382,6 +382,15 @@ main > h3,
 main > h2 {
   margin-top: 1.5rem;
 }
+/* Text pages: section headings sized for prose, and links marked by more than color */
+main > h2 {
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+}
+main > p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
 main > h4 {
   margin-bottom: 0;
 }

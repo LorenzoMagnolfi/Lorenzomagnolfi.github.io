@@ -35,11 +35,13 @@ jobs:
             _site/cv/index.html
             _site/sitemap/index.html
             _site/sitemap.xml
+            _site/privacy/index.html
             _site/terms/index.html
             _site/404.html
             _site/assets/css/academic.css
             _site/assets/js/academic.js
             _site/images/LMprofile.jpg
+            _site/images/LMprofile-square.jpg
             _site/images/favicon.svg
             _site/images/apple-touch-icon-180x180.png
             _site/files/cv_magnolfi.pdf
