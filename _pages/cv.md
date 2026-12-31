@@ -1,14 +1,21 @@
 ---
-layout: archive
+layout: academic
 title: "CV"
 permalink: /cv/
-author_profile: true
+description: Curriculum vitae for Lorenzo Magnolfi, Associate Professor of Economics at The Ohio State University.
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<div class="index-head">
+  <h1>Curriculum vitae</h1>
+  <a href="{{ '/files/cv_magnolfi.pdf' | relative_url }}" target="_blank" rel="noopener">Open CV (PDF)</a>
+</div>
 
-You can download my full CV as a [PDF here]({{ base_path }}/files/cv_magnolfi.pdf) (updated December 2026).
-
-<embed src="{{ base_path }}/files/cv_magnolfi.pdf" width="100%" height="900px" type="application/pdf" />
+<div class="cv-info">
+  <span>Updated December 2026</span>
+  <a href="{{ '/files/cv_magnolfi.pdf' | relative_url }}" download>Download CV</a>
+</div>
+<object class="cv-document" data="{{ '/files/cv_magnolfi.pdf' | relative_url }}" type="application/pdf" aria-label="Lorenzo Magnolfi’s curriculum vitae">
+  <a href="{{ '/files/cv_magnolfi.pdf' | relative_url }}">View the PDF</a>
+</object>

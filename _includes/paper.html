@@ -1,0 +1,44 @@
+{% assign paper = include.paper %}
+{% assign url = paper.pdf | default: paper.resource.url %}
+{% assign title_url = paper.article | default: url %}
+{% assign label = paper.resource.label | default: "PDF" %}
+<article class="paper{% if paper.year %} dated{% endif %}">
+  {% if paper.year %}<span class="year">{{ paper.year }}</span>{% endif %}
+  <div class="citation">
+    <h3>{% if title_url %}<a href="{{ title_url | relative_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+    <p class="byline">With {% for author in paper.authors -%}
+      {%- assign profile = site.data.coauthors[author] -%}
+      {%- unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless -%}
+      {%- if profile %}<a href="{{ profile | escape }}" target="_blank" rel="noopener">{{ author | escape }}</a>{% else %}{{ author | escape }}{% endif -%}
+    {%- endfor %}</p>
+    {% if paper.journal or paper.status %}
+      <p class="status">{{ paper.status }}{% if paper.journal %} <em>{{ paper.journal | escape }}</em>{% endif %}{% if paper.month %}, {{ paper.month }} {{ paper.year }}{% endif %}</p>
+    {% endif %}
+    {% unless include.compact %}
+      {% if paper.note %}<p class="status">{{ paper.note | escape }}</p>{% endif %}
+      {% if paper.supersedes %}
+        <p class="status">Supersedes <a href="{{ paper.supersedes.url | relative_url }}" target="_blank" rel="noopener">{{ paper.supersedes.title }}</a> with {{ paper.supersedes.authors }}.</p>
+      {% endif %}
+      {% if paper.links %}
+        <div class="extra">
+          {% for link in paper.links %}
+            <a href="{{ link.url | relative_url | escape }}" target="_blank" rel="noopener">{{ link.label | escape }}</a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endunless %}
+  </div>
+  {% if url or paper.summary %}
+    <div class="row-tools">
+      {% if url %}
+        <a href="{{ url | relative_url | escape }}" target="_blank" rel="noopener" aria-label="{{ label }} for {{ paper.title | escape }}">{{ label }}</a>
+      {% endif %}
+      {% if paper.summary %}
+        <button type="button" aria-controls="summary-{{ paper.title | slugify }}" aria-expanded="false" hidden>Summary</button>
+      {% endif %}
+    </div>
+  {% endif %}
+  {% if paper.summary %}
+    <p class="summary" id="summary-{{ paper.title | slugify }}">{{ paper.summary | escape }}</p>
+  {% endif %}
+</article>

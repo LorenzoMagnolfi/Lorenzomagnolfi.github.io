@@ -11,4 +11,6 @@ sitemap:
     <priority>1.0</priority>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
+  <url><loc>{{ site.url }}/research/</loc></url>
+  <url><loc>{{ site.url }}/cv/</loc></url>
 </urlset>

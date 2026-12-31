@@ -1,0 +1,37 @@
+---
+layout: academic
+permalink: /
+title: Lorenzo Magnolfi
+description: Lorenzo Magnolfi is an Associate Professor of Economics at The Ohio State University working on empirical industrial organization and the econometrics of games.
+redirect_from:
+  - /about/
+  - /about.html
+---
+<div class="intro">
+  <img src="{{ '/images/LMprofile.jpg' | relative_url }}" width="899" height="1599" alt="Lorenzo Magnolfi" fetchpriority="high">
+  <div class="credentials">
+    <h1>{{ site.name }}</h1>
+    <p class="role">Associate Professor of Economics<span class="divider"> · </span><span>The Ohio State University</span></p>
+  </div>
+  <p class="about">I work on empirical industrial organization and the econometrics of games. I study how firms compete and how algorithms set prices.</p>
+  <nav class="bio-links" aria-label="Contact and academic profiles">
+    <a href="mailto:{{ site.author.email }}"><svg viewBox="0 0 20 16" width="16" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1.25" y="1.25" width="17.5" height="13.5" rx="2"/><path d="m2 3 8 6 8-6"/></svg>Email</a>
+    <a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener">Google Scholar</a>
+    <a href="{{ site.author.orcid | escape }}" target="_blank" rel="noopener">ORCID</a>
+    <a href="{{ '/files/research_statement.pdf' | relative_url }}" target="_blank" rel="noopener">Research statement</a>
+  </nav>
+</div>
+<section aria-labelledby="selected" data-research-path="{{ '/research/' | relative_url }}">
+  <div class="rule">
+    <h2 id="selected">Selected research</h2>
+    <a class="all" href="{{ '/research/' | relative_url }}">All research</a>
+  </div>
+  {% assign works = '' | split: ',' %}
+  {% for group in site.data.research %}
+    {% assign works = works | concat: group.papers %}
+  {% endfor %}
+  {% assign featured = works | where_exp: 'p', 'p.featured' | sort: 'featured' %}
+  {% for item in featured %}
+    {% include paper.html paper=item compact=true %}
+  {% endfor %}
+</section>

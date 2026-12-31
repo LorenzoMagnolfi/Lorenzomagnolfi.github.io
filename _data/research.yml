@@ -1,0 +1,250 @@
+# The order here is the order on Research. A featured rank also puts a paper on Home.
+- id: working-papers
+  label: Working papers
+  papers:
+
+    - title: 'Estimation of Games under No Regret: Structural Econometrics for AI'
+      authors:
+        - Niccolò Lomys
+      featured: 3
+      pdf: /files/papers/StructuralAi.pdf
+      status: Revise and resubmit at
+      journal: Journal of Political Economy
+      links:
+        - label: SSRN
+          url: https://ssrn.com/abstract=4269273
+        - label: NET Institute 24-05
+          url: https://ideas.repec.org/p/net/wpaper/2405.html
+        - label: EC ’25 extended abstract
+          url: https://dl.acm.org/doi/10.1145/3736252.3742516
+      summary: What can prices tell us about costs when sellers use learning algorithms? We use a property
+        of these algorithms called no regret to estimate sellers’ costs in an online market for used smartphones.
+
+    - title: 'Conduct and Scale Economies: Evaluating Tariffs in the US Automobile Market'
+      authors:
+        - Marco Duarte
+        - Daniel Quint
+        - Mikkel Sølvsten
+        - Christopher Sullivan
+      featured: 2
+      pdf: /files/papers/ConductAndScale_DMQSS_Mar2026.pdf
+      status: Conditionally accepted at
+      journal: American Economic Review
+      summary: We estimate how changes in production affect automakers’ costs. In our model, tariffs on
+        imported cars alone cause prices of US-assembled cars to fall slightly. Extending the tariffs
+        to imported parts reverses that effect.
+
+    - title: Testing Information Ordering for Strategic Agents
+      authors:
+        - Sukjin Han
+        - Hiroaki Kaido
+      resource:
+        label: arXiv
+        url: https://arxiv.org/abs/2402.19425
+      status: Revise and resubmit at
+      journal: Journal of Econometrics
+
+    - title: 'Market Counterfactuals with Flexible Supply: An ML/AI Approach'
+      authors:
+        - Harold Chiang
+        - Jack Collison
+        - Christopher Sullivan
+      featured: 1
+      pdf: /files/papers/MarketCounterfactuals_CCMS_Dec2026.pdf
+      links:
+        - label: EC ’25 extended abstract
+          url: https://dl.acm.org/doi/10.1145/3736252.3742649
+      summary: We use machine learning to predict how prices respond to changes in market structure. Across
+        five US airline mergers, our model cuts average price prediction error by more than three quarters
+        relative to standard Bertrand–Nash models.
+
+    - title: 'Learning Firm Conduct: Pass-Through as a Foundation for Instrument Relevance'
+      authors:
+        - Adam Dearing
+        - Daniel Quint
+        - Christopher Sullivan
+        - Sarah Waldfogel
+      pdf: /files/papers/LearningFirmConduct.pdf
+      links:
+        - label: NBER 32863
+          url: https://www.nber.org/papers/w32863
+      supersedes:
+        title: Falsifying Models of Firm Conduct
+        url: /files/papers/FalsifyingFirmConduct.pdf
+        authors: Daniel Quint, Christopher Sullivan and Sarah Waldfogel
+
+    - title: 'Explaining Delaware’s Dominance: Firm Heterogeneity and Demand for Legal Flexibility'
+      authors:
+        - Ofer Eldar
+      resource:
+        label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5507918
+
+    - title: 'Platform Switching Policies under Collusion: Unintended Consequences for Digital Platforms'
+      authors:
+        - John Higgins
+        - Daniel Quint
+        - Christopher Sullivan
+      pdf: /files/papers/PlatformCollusion.pdf
+
+    - title: An Equilibrium Model of Rollover Lotteries
+      authors:
+        - Giovanni Compiani
+        - Lones Smith
+      pdf: /files/papers/Rollover.pdf
+
+    - title: Political Connections and Market Structure
+      authors:
+        - Camilla Roncoroni
+      pdf: /files/papers/PoliticalConnectionsMarketStructure.pdf
+      status: Public Utility Research Prize, IIOC 2017
+      note: Resting, for now
+
+- id: published-papers
+  label: Publications
+  papers:
+
+    - title: The Competitive Conduct of Consumer Cooperatives
+      authors:
+        - Marco Duarte
+        - Camilla Roncoroni
+      article: https://onlinelibrary.wiley.com/doi/10.1111/1756-2171.12496
+      resource:
+        label: Preprint
+        url: /files/papers/Cooperatives.pdf
+      journal: RAND Journal of Economics
+      year: 2025
+      month: March
+      links:
+        - label: Video
+          url: https://youtu.be/O4qBSvh3SUU
+
+    - title: Triplet Embeddings for Demand Estimation
+      authors:
+        - Jonathon McClure
+        - Alan Sorensen
+      article: https://www.aeaweb.org/articles?id=10.1257/mic.20220248
+      resource:
+        label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4113399
+      journal: 'American Economic Journal: Microeconomics'
+      year: 2025
+      month: February
+      links:
+        - label: EC ’22 extended abstract
+          url: https://dl.acm.org/doi/10.1145/3490486.3538282
+
+    - title: Testing Firm Conduct
+      authors:
+        - Marco Duarte
+        - Mikkel Sølvsten
+        - Christopher Sullivan
+      article: https://www.econometricsociety.org/publications/quantitative-economics/2024/07/01/Testing-Firm-Conduct
+      resource:
+        label: arXiv
+        url: https://arxiv.org/abs/2301.06720
+      journal: Quantitative Economics
+      year: 2024
+      month: July
+
+    - title: The Rise of Urgent Care Centers
+      authors:
+        - Corina Mommaerts
+        - Natalia Serna
+        - Christopher Sullivan
+      article: https://www.journals.uchicago.edu/doi/10.1086/727821
+      resource:
+        label: Preprint
+        url: /files/papers/RiseUCCs.pdf
+      journal: Journal of Political Economy Microeconomics
+      year: 2024
+      month: May
+
+    - title: Estimation of Discrete Games with Weak Assumptions on Information
+      authors:
+        - Camilla Roncoroni
+      article: https://academic.oup.com/restud/advance-article-abstract/doi/10.1093/restud/rdac058/6670639
+      resource:
+        label: Preprint
+        url: /files/papers/EstimationDiscrGamesWeakInfo.pdf
+      journal: Review of Economic Studies
+      year: 2023
+      month: July
+      note: Featured Article · Young Economists’ Essay Award (EARIE 2016) · Young Economist Prize (JEI
+        2016)
+
+    - title: Differentiated-Products Cournot Attributes Higher Markups Than Bertrand-Nash
+      authors:
+        - Daniel Quint
+        - Christopher Sullivan
+        - Sarah Waldfogel
+      article: https://doi.org/10.1016/j.econlet.2022.110804
+      resource:
+        label: Preprint
+        url: /files/papers/DiffProdCournot.pdf
+      journal: Economics Letters
+      year: 2022
+      month: October
+
+    - title: A Comparison of Testing and Estimation of Firm Conduct
+      authors:
+        - Christopher Sullivan
+      article: https://www.sciencedirect.com/science/article/pii/S0165176522000246
+      resource:
+        label: Preprint
+        url: /files/papers/AComparisonOfTestingEstimationFirmConduct.pdf
+      journal: Economics Letters
+      year: 2022
+      month: March
+
+    - title: Regulatory Competition and the Market for Corporate Law
+      authors:
+        - Ofer Eldar
+      article: https://www.aeaweb.org/articles?id=10.1257%2Fmic.20180056
+      resource:
+        label: SSRN
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2685969
+      journal: 'American Economic Journal: Microeconomics'
+      year: 2020
+      month: May
+      links:
+        - label: Harvard Law School Forum
+          url: https://corpgov.law.harvard.edu/2015/12/28/regulatory-competition-and-the-market-for-corporate-law/
+
+- id: work-in-progress
+  label: Work in progress
+  papers:
+
+    - title: 'Robust Identification in Repeated Games: An Empirical Approach to Algorithmic Competition'
+      authors:
+        - Antonio Cozzolino
+        - Cristina Gualdani
+        - Ivan Gufler
+        - Niccolò Lomys
+
+    - title: Intermediaries and Market Competition in Health Insurance
+      authors:
+        - Naoki Aizawa
+        - Honglin Li
+        - Christopher Sullivan
+        - Pietro Tebaldi
+
+    - title: 'Measuring Substitution in Attention Markets: The Case of Mobile Apps'
+      authors:
+        - Jonathon McClure
+        - Alan Sorensen
+        - Henry Ziao Zhao
+
+- id: software
+  label: Software
+  papers:
+
+    - title: 'pyRVtest: Python Package for Testing Firm Conduct'
+      authors:
+        - Marco Duarte
+        - Mikkel Sølvsten
+        - Christopher Sullivan
+        - Anya Tarascina
+      resource:
+        label: GitHub
+        url: https://github.com/anyatarascina/pyRVtest

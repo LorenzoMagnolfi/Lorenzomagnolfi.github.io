@@ -1,0 +1,23 @@
+---
+layout: academic
+permalink: /research/
+title: Research
+description: Working papers, publications, ongoing research and software by Lorenzo Magnolfi.
+---
+<div class="index-head">
+  <h1>Research</h1>
+  <a href="{{ '/files/research_statement.pdf' | relative_url }}" target="_blank" rel="noopener">Research statement</a>
+</div>
+<nav class="categories" aria-label="Research sections">
+  {% for group in site.data.research %}
+    <a href="#{{ group.id }}">{{ group.label }}{% if group.papers.size > 1 %} <small>{{ group.papers.size }}</small>{% endif %}</a>
+  {% endfor %}
+</nav>
+{% for group in site.data.research %}
+  <section class="research-group" id="{{ group.id }}" aria-labelledby="title-{{ group.id }}">
+    <h2 id="title-{{ group.id }}">{{ group.label }}</h2>
+    {% for item in group.papers %}
+      {% include paper.html paper=item %}
+    {% endfor %}
+  </section>
+{% endfor %}
