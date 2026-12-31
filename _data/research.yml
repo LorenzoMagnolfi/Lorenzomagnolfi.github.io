@@ -84,10 +84,11 @@
         url: /files/papers/FalsifyingFirmConduct.pdf
         authors: Daniel Quint, Christopher Sullivan and Sarah Waldfogel
       summary: >-
-        When can an instrument distinguish competing models of firm conduct? We show how the answer
-        depends on the models’ predictions for cost pass-through. To study how tax rates affect
-        revenue in Washington’s cannabis market, we use variation in ad valorem taxes. We reject
-        Bertrand pricing in favor of a simple rule in which retailers charge twice marginal cost.
+        We show that different instruments target different features of cost pass-through. This
+        allows researchers to select instruments for testing firm conduct based on the
+        counterfactual of interest. In Washington’s cannabis market, the data favor a simple rule
+        of pricing at twice marginal cost over Bertrand competition. The two models imply
+        revenue-maximizing tax rates of 36% and 44%, respectively.
 
     - title: 'Explaining Delaware’s Dominance: Firm Heterogeneity and Demand for Legal Flexibility'
       authors:
@@ -96,11 +97,11 @@
         label: SSRN
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5507918
       summary: >-
-        Why did Delaware become the dominant state of incorporation for US public firms? In our
-        model, firms value flexible legal standards when the appropriate balance of power between
-        managers and shareholders depends on circumstances. We find that rising institutional
-        ownership and acquisition activity can account for Delaware’s gain in market share between
-        1980 and 2010.
+        When a board resists a takeover, it may be protecting shareholders or entrenching
+        management. We study why firms value the flexibility of Delaware corporate law, which
+        allows courts to distinguish between these cases. Our counterfactuals suggest that rising
+        institutional ownership and takeover activity can account for Delaware’s gain in market
+        share between 1980 and 2010.
 
     - title: 'Platform Switching Policies under Collusion: Unintended Consequences for Digital Platforms'
       authors:
@@ -120,10 +121,11 @@
         - Lones Smith
       pdf: /files/papers/Rollover.pdf
       summary: >-
-        We model the expected monetary loss on a lottery ticket as the price buyers pay for the
-        thrill of playing. As the jackpot rolls over, changes in this price allow us to trace out
-        demand for Powerball tickets. Even small departures from risk neutrality imply sales far
-        from those we observe.
+        We treat the expected monetary loss on a lottery ticket as the price of the thrill of
+        playing. Lottery rules determine supply, and jackpot rollovers shift supply, allowing us to
+        estimate demand. Powerball sales provide an empirical test of Rabin’s calibration argument.
+        Even slight risk aversion implies that ticket sales should respond little to increases in
+        large jackpots. In the data, sales increase at an increasing rate.
 
     - title: Political Connections and Market Structure
       authors:
@@ -176,10 +178,11 @@
         - label: EC ’22 extended abstract
           url: https://dl.acm.org/doi/10.1145/3490486.3538282
       summary: >-
-        How can we estimate demand when product characteristics are hard to measure? We ask survey
-        respondents which of two products is more similar to a third. We use their answers to
-        measure distances between products. For breakfast cereals, incorporating these distances
-        improves model fit and yields more plausible substitution patterns.
+        Which of two products is more similar to a third? We use survey responses to questions of
+        this form to recover product characteristics for demand estimation. Using observed
+        characteristics, we find that Cocoa Krispies and Honey Nut Cheerios are almost equally good
+        substitutes for Cocoa Pebbles. Using the embedding, the estimated cross-price elasticity is
+        almost twice as large for Cocoa Krispies.
 
     - title: Testing Firm Conduct
       authors:
@@ -230,10 +233,11 @@
       note: Featured Article · Young Economists’ Essay Award (EARIE 2016) · Young Economist Prize (JEI
         2016)
       summary: >-
-        We study how to estimate discrete games when players know their own payoffs but the
-        researcher does not know what else they observe. Using Bayes correlated equilibrium, we
-        characterize the full set of parameter values consistent with observed play. We apply the
-        method to study how large shopping malls affect supermarket entry in Italy.
+        We characterize the sharp identified set in discrete games without specifying what players
+        know beyond their own payoffs. Our approach relies on Bayes correlated equilibrium. In an
+        application to supermarket entry in Italy, a model of complete information implies that
+        large shopping malls reduce profits for two of the three supermarket groups. Under our
+        weaker assumptions, we cannot identify the sign of this effect for any of the three.
 
     - title: Differentiated-Products Cournot Attributes Higher Markups Than Bertrand-Nash
       authors:
@@ -264,10 +268,11 @@
       year: 2022
       month: March
       summary: >-
-        We compare testing two models of firm conduct with estimating a parameter that nests both.
-        An instrument may distinguish the two models even when it fails to identify that parameter.
-        When both models are misspecified, the relative performance of testing depends on how well
-        the better of the two approximates actual conduct.
+        We show that testing two models of firm conduct is less demanding of the instruments than
+        estimating even a single conduct parameter. An instrument may distinguish between two
+        models while leaving multiple parameter values consistent with the data. Under
+        misspecification, however, the relative performance of testing depends on how well the
+        candidate models approximate actual conduct.
 
     - title: Regulatory Competition and the Market for Corporate Law
       authors:
