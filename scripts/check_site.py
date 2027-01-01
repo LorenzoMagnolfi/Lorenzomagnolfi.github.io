@@ -13,6 +13,8 @@ class Page(HTMLParser):
         self.tags = []
         self.structured = []
         self.in_structured = False
+        self.links = []  # (attributes, text) of every <a>
+        self.open_links = []
         self.feed(path.read_text(encoding="utf-8"))
 
     def handle_starttag(self, tag, attrs):
@@ -21,21 +23,27 @@ class Page(HTMLParser):
         if tag == "script" and attrs.get("type") == "application/ld+json":
             self.structured.append("")
             self.in_structured = True
+        if tag == "a":
+            self.open_links.append([attrs, ""])
 
     def handle_endtag(self, tag):
         if tag == "script":
             self.in_structured = False
+        if tag == "a" and self.open_links:
+            self.links.append(tuple(self.open_links.pop()))
 
     def handle_data(self, data):
         if self.in_structured:
             self.structured[-1] += data
+        for link in self.open_links:
+            link[1] += data
 
     def values(self, attr):
         return [attrs[attr] for _, attrs in self.tags if attr in attrs]
 
 
 def check(root):
-    for path in ["index.html", "research/index.html", "cv/index.html",
+    for path in ["index.html", "research/index.html", "bio/index.html", "cv/index.html",
                  "sitemap/index.html", "privacy/index.html", "404.html"]:
         page = Page(root / path)
         ids = page.values("id")
@@ -43,6 +51,9 @@ def check(root):
         assert len([t for t, _ in page.tags if t == "h1"]) == 1, path
         for ref in page.values("aria-controls") + page.values("aria-labelledby"):
             assert ref in ids, f"Missing target {ref} on {path}"
+        for attrs, text in page.links:
+            # Icon-only links must still carry a name for screen readers.
+            assert text.strip() or attrs.get("aria-label"), f"Unnamed link {attrs.get('href')} on {path}"
         for link in page.values("href") + page.values("src") + page.values("data"):
             url = urlsplit(link)
             if url.scheme in {"mailto", "https", "http"}:
@@ -64,6 +75,12 @@ def check(root):
         if path == "index.html":
             assert sum(t == "article" for t, _ in page.tags) == 3, "Expected three featured papers"
             assert len(page.structured) == 1, "Expected structured data on the homepage"
+            assert sum(t == "svg" for t, _ in page.tags) >= 3, "Expected the profile icons"
+        if path == "bio/index.html":
+            # A paper whose title no longer matches _data/research.yml falls back to
+            # the research page, so only the header and one sentence may link there.
+            fallbacks = sum(a.get("href") == "/research/" for a, _ in page.links)
+            assert fallbacks == 2, "A paper link on the Bio page no longer matches research.yml"
         if path == "research/index.html":
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"

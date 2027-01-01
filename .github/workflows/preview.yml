@@ -32,6 +32,7 @@ jobs:
           path: |
             _site/index.html
             _site/research/index.html
+            _site/bio/index.html
             _site/cv/index.html
             _site/sitemap/index.html
             _site/sitemap.xml

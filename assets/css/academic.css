@@ -159,20 +159,40 @@ h1 {
 .about {
   font: 400 clamp(1.0625rem, 1.95vw, 1.3125rem)/1.5 var(--serif);
   letter-spacing: -0.012em;
-  max-width: 61ch;
+  max-width: 68ch;
   margin: 17px 0 7px;
-  text-wrap: pretty;
+  /* Even lines, so the link that closes the paragraph never sits alone. */
+  text-wrap: balance;
 }
-.bio-links {
+.about a,
+.prose a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+/* Icon links. Each target is 44px square; the negative margin lines the first
+   glyph up with the text above it. */
+.profiles {
   display: flex;
-  flex-wrap: wrap;
   align-self: start;
-  align-items: center;
-  column-gap: clamp(0.75rem, 2.2vw, 1.6875rem);
-  font: 500 0.875rem/1.4 var(--ui);
-  letter-spacing: -0.015em;
+  margin-left: -11px;
 }
-.bio-links a,
+.profiles a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--main);
+}
+.profiles a:hover {
+  color: var(--green);
+}
+.profiles svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
 .row-tools :is(a, button),
 .all,
 .index-head a {
@@ -180,9 +200,6 @@ h1 {
   align-items: center;
   gap: 5px;
   min-height: 44px;
-}
-.bio-links svg {
-  margin-right: 2px;
 }
 
 /* Shared research list */
@@ -394,6 +411,29 @@ main > p a {
 main > h4 {
   margin-bottom: 0;
 }
+/* Bio page: reading text in the serif face */
+.prose {
+  max-width: 68ch;
+  padding-bottom: 1.75rem;
+  font: 400 clamp(1.0625rem, 1.6vw, 1.1875rem)/1.6 var(--serif);
+  letter-spacing: -0.008em;
+  text-wrap: pretty;
+}
+.prose p + p,
+.prose ol + p {
+  margin-top: 1.1em;
+}
+.prose ol {
+  margin: 0.9em 0 0;
+  padding-left: 1.5em;
+}
+.prose li + li {
+  margin-top: 0.8em;
+}
+.prose li::marker {
+  font: 500 0.875em/1 var(--ui);
+  color: var(--green);
+}
 .cv-info {
   display: flex;
   align-items: center;
@@ -435,10 +475,6 @@ footer a {
     grid-template-rows: auto auto auto;
     column-gap: 3.6vw;
   }
-  .bio-links {
-    font-size: 0.875rem;
-    column-gap: 13px;
-  }
   .role {
     margin-top: 8px;
   }
@@ -472,10 +508,9 @@ footer a {
   .divider {
     display: none;
   }
-  .bio-links {
+  .profiles {
     grid-column: 1/-1;
-    gap: 0 1.375rem;
-    margin-top: 9px;
+    margin-top: 5px;
   }
   .intro img {
     grid-row: 1/3;
@@ -517,16 +552,25 @@ footer a {
   .top {
     min-height: 54px;
   }
+  /* The name and four links do not fit side by side on a phone. Links take
+     their spacing from padding, and the name stands in for the Home link. */
   .top nav {
     font-size: 0.875rem;
-    gap: 18px;
+    gap: 0;
+    margin-right: -8px;
+  }
+  .top nav a {
+    padding-inline: 8px;
   }
   .signature {
     font-size: 1.0625rem;
   }
+  .signature + nav .home {
+    display: none;
+  }
   .top nav:only-child {
     margin-inline: auto;
-    gap: 2rem;
+    gap: 1rem;
   }
   .intro {
     grid-template-columns: 23% 1fr;
@@ -552,15 +596,9 @@ footer a {
     font-size: 1.0625rem;
     margin-top: 16px;
   }
-  .bio-links {
-    display: grid;
-    grid-template-columns: max-content auto;
-    justify-items: start;
-    font-size: 0.875rem;
-    gap: 0 1.375rem;
-    margin-top: 5px;
+  .profiles {
+    margin-top: 2px;
   }
-  .bio-links a,
   .row-tools :is(button, a) {
     min-height: 44px;
   }
@@ -615,7 +653,7 @@ footer a {
   }
 }
 @media (pointer: coarse) {
-  :is(.extra, .bio-links, .row-tools, .top nav) :is(button, a) {
+  :is(.extra, .row-tools, .top nav) :is(button, a) {
     min-height: 44px;
     min-width: 44px;
   }

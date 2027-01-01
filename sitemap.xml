@@ -12,5 +12,6 @@ sitemap:
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
   </url>
   <url><loc>{{ site.url }}/research/</loc></url>
+  <url><loc>{{ site.url }}/bio/</loc></url>
   <url><loc>{{ site.url }}/cv/</loc></url>
 </urlset>

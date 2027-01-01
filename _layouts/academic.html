@@ -82,7 +82,7 @@
         "affiliation": {"@type": "CollegeOrUniversity", "name": "The Ohio State University", "url": "https://www.osu.edu/"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Yale University", "url": "https://www.yale.edu/"},
         "address": {"@type": "PostalAddress", "streetAddress": "232 Bricker Hall, 190 N Oval Mall", "addressLocality": "Columbus", "addressRegion": "OH", "postalCode": "43210", "addressCountry": "US"},
-        "sameAs": [{{ site.author.googlescholar | jsonify }}, {{ site.author.orcid | jsonify }}],
+        "sameAs": [{{ site.author.googlescholar | jsonify }}, {{ site.author.orcid | jsonify }}{% if site.author.linkedin %}, {{ site.author.linkedin | jsonify }}{% endif %}],
         "knowsAbout": ["Industrial Organization", "Econometrics of Games", "Econometrics", "Structural Econometrics", "Game Theory", "Machine Learning", "Artificial Intelligence", "Healthcare Economics"]
       }
     ]
@@ -107,7 +107,7 @@
           {% if item.url == '/cv/' %}
             <a class="cv-mobile" href="{{ '/files/cv_magnolfi.pdf' | relative_url }}" aria-label="CV (PDF)">CV</a>
           {% endif %}
-          <a href="{{ item.url | relative_url }}"{% if item.url == '/cv/' %} class="cv-desktop"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          <a href="{{ item.url | relative_url }}"{% if item.url == '/cv/' %} class="cv-desktop"{% elsif item.url == '/' %} class="home"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     </header>

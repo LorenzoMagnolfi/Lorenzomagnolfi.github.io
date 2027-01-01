@@ -11,5 +11,8 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Bio"
+    url: /bio/
+
   - title: "CV"
     url: /cv/
