@@ -15,7 +15,7 @@ author:
   googlescholar: "https://scholar.google.com/citations?user=juhwsRsAAAAJ&hl=en"
   orcid: "https://orcid.org/0000-0002-5657-9520"
   # LinkedIn profile address. Leave empty to hide the LinkedIn icon.
-  linkedin:
+  linkedin: "https://www.linkedin.com/in/lorenzo-magnolfi-16725a13b"
 
 # Google Analytics 4. Loaded in production builds only (see _layouts/academic.html).
 analytics:
