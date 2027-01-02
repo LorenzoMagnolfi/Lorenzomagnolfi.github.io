@@ -68,6 +68,15 @@ def check(root):
             assert len(article["author"]) >= 2 and meta["citation_publication_date"], path
             if "citation_pdf_url" in meta:
                 assert (root / urlsplit(meta["citation_pdf_url"]).path.lstrip("/")).is_file(), path
+            # The header marks Research as the current section of a paper page.
+            current = [a.get("href") for tag, a in page.tags if tag == "a" and a.get("aria-current")]
+            assert current == ["/research/"], f"Research is not marked as current on {path}"
+            # Papers and outside links open in a new tab, as they do on the research page.
+            for attrs, _ in page.links:
+                href = attrs.get("href", "")
+                if href.startswith(("http", "/files/papers/")):
+                    assert attrs.get("target") == "_blank" and "noopener" in attrs.get("rel", ""), \
+                        f"{href} on {path} should open in a new tab"
         ids = page.values("id")
         assert len(set(ids)) == len(ids), f"Duplicate ID on {path}"
         assert len([t for t, _ in page.tags if t == "h1"]) == 1, path

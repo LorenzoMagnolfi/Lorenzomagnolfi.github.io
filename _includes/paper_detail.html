@@ -8,11 +8,11 @@
     {% if work.status %} · {{ work.status | escape }} <em>{{ work.journal | escape }}</em>{% endif %}{% endif %}
   </p>
   <div class="paper-links">
-    {% if work.article %}<a href="{{ work.article | escape }}">Journal article</a>{% endif %}
-    <a href="{{ source_url | relative_url | escape }}">{{ work.resource.label | default: 'PDF' | escape }}</a>
-    {% for link in work.links %}<a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }}</a>{% endfor %}
+    {% if work.article %}<a href="{{ work.article | escape }}" target="_blank" rel="noopener">Journal article</a>{% endif %}
+    <a href="{{ source_url | relative_url | escape }}" target="_blank" rel="noopener">{{ work.resource.label | default: 'PDF' | escape }}</a>
+    {% for link in work.links %}<a href="{{ link.url | relative_url | escape }}" target="_blank" rel="noopener">{{ link.label | escape }}</a>{% endfor %}
   </div>
   <h2>Abstract</h2>
   <p class="paper-abstract">{{ page.abstract | strip | escape }}</p>
-  {% if page.archive_url %}<p class="status">Earlier draft · <a href="{{ page.archive_url | relative_url }}">{{ page.archive_label }} (PDF)</a></p>{% endif %}
+  {% if page.archive_url %}<p class="status">Earlier draft · <a href="{{ page.archive_url | relative_url }}" target="_blank" rel="noopener">{{ page.archive_label }} (PDF)</a></p>{% endif %}
 </article>

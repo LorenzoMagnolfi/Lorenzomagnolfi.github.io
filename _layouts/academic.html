@@ -120,7 +120,7 @@
           {% if item.url == '/cv/' %}
             <a class="cv-mobile" href="{{ '/files/cv_magnolfi.pdf' | relative_url }}" aria-label="CV (PDF)">CV</a>
           {% endif %}
-          <a href="{{ item.url | relative_url }}"{% if item.url == '/cv/' %} class="cv-desktop"{% elsif item.url == '/' %} class="home"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          <a href="{{ item.url | relative_url }}"{% if item.url == '/cv/' %} class="cv-desktop"{% elsif item.url == '/' %} class="home"{% endif %}{% if item.url == page.url %} aria-current="page"{% elsif page.paper_id and item.url == '/research/' %} aria-current="true"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
     </header>
