@@ -78,9 +78,9 @@ def check(root):
             assert sum(t == "svg" for t, _ in page.tags) >= 3, "Expected the profile icons"
         if path == "bio/index.html":
             # A paper whose title no longer matches _data/research.yml falls back to
-            # the research page, so only the header and one sentence may link there.
+            # the research page, so only the header link may point there.
             fallbacks = sum(a.get("href") == "/research/" for a, _ in page.links)
-            assert fallbacks == 2, "A paper link on the Bio page no longer matches research.yml"
+            assert fallbacks == 1, "A paper link on the Bio page no longer matches research.yml"
         if path == "research/index.html":
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"
