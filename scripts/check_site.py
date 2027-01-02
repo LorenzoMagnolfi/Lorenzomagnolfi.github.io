@@ -94,10 +94,9 @@ def check(root):
             assert len(page.structured) == 1, "Expected structured data on the homepage"
             assert sum(t == "svg" for t, _ in page.tags) >= 3, "Expected the profile icons"
         if path == "bio/index.html":
-            # A paper whose title no longer matches _data/research.yml falls back to
-            # the research page, so only the header link may point there.
+            assert len({a.get("href") for a, _ in page.links} & {"/" + p[:-10] for p in papers}) >= 5
             fallbacks = sum(a.get("href") == "/research/" for a, _ in page.links)
-            assert fallbacks == 1, "A paper link on the Bio page no longer matches research.yml"
+            assert fallbacks == 1, "Unexpected generic research link on Bio"
         if path == "research/index.html":
             assert {"/" + p[:-10] for p in papers} <= set(page.values("href")), "Unlinked paper"
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
@@ -105,17 +104,17 @@ def check(root):
             targets = page.values("aria-controls")
             assert len(set(targets)) == len(targets), "Duplicate summary controls"
             group = None
-            papers = summaries = 0
+            paper_count = summaries = 0
             for tag, attrs in page.tags:
                 if tag == "section":
                     group = attrs.get("id")
                 elif tag == "article" and group in {"working-papers", "published-papers"}:
-                    papers += 1
+                    paper_count += 1
                 elif "summary" in attrs.get("class", "").split():
                     assert group in {"working-papers", "published-papers"}, f"Unexpected summary in {group}"
                     assert attrs["id"] in targets, "Summary missing its control"
                     summaries += 1
-            assert len(targets) == summaries == papers >= 17, "Missing or unexpected summary controls"
+            assert len(targets) == summaries == paper_count >= 17, "Missing or unexpected summary controls"
         print(f"Checked {path}")
     assert (root / "terms/index.html").is_file(), "Missing redirect from the old /terms/ address"
 

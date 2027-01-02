@@ -44,3 +44,9 @@ or with Docker, `docker compose up`. Both serve the site at <http://localhost:40
 ## Credits
 
 The repository started from the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template, which is MIT licensed (see `LICENSE`). The current design does not use the template's theme. The profile icons come from [Simple Icons](https://simpleicons.org/) (CC0) and Material Symbols (Apache 2.0).
+
+## Paper addresses
+
+A slug in `_data/research.yml` links the title to `/research/<slug>/`. Keep the slug stable across revisions. Pair it with `_pages/papers/<slug>.html` for citation order, date, abstract and optional archive. Keep citation dates and display dates in sync. The journal name and file link on Research still go directly to the source. Both sitemaps list the paper pages.
+
+After a local Jekyll build run `python scripts/paper_aliases.py _site` before `python scripts/check_site.py _site`. Both workflows do this automatically. Replace current PDFs at their stable paths. Store earlier versions under `files/papers/archive/`. Legacy URLs serve copies of the current PDF.
