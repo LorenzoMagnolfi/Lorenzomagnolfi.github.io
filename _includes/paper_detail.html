@@ -12,11 +12,7 @@
     <a href="{{ source_url | relative_url | escape }}">{{ work.resource.label | default: 'PDF' | escape }}</a>
     {% for link in work.links %}<a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }}</a>{% endfor %}
   </div>
-  <h2>Summary</h2>
-  <p>{{ work.summary | escape }}</p>
-  {% if page.abstract %}
-  <h2>{% if work.year %}Preprint abstract{% else %}Abstract{% endif %}</h2>
-  <p>{{ page.abstract | escape }}</p>
-  {% endif %}
+  <h2>Abstract</h2>
+  <p class="paper-abstract">{{ page.abstract | strip | escape }}</p>
   {% if page.archive_url %}<p class="status">Earlier draft · <a href="{{ page.archive_url | relative_url }}">{{ page.archive_label }} (PDF)</a></p>{% endif %}
 </article>

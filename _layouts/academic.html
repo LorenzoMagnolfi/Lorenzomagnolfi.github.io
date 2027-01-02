@@ -14,7 +14,7 @@
       {% if work %}{% break %}{% endif %}
     {% endfor %}
     {% assign heading = work.title | append: ' | ' | append: site.title %}
-    {% assign description = work.summary | strip | truncate: 195 %}
+    {% assign description = page.abstract | strip | truncate: 195 %}
     {% assign source_url = work.pdf | default: work.resource.url %}
     {% assign iso_date = page.citation_date | replace: '/', '-' %}
     {% include citation.html %}

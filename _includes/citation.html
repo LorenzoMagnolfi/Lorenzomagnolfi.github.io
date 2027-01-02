@@ -14,7 +14,6 @@
   "datePublished": {{ iso_date | jsonify }},
   "author": [{% for author in page.citation_authors %}{"@type":"Person","name":{{ author | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
   {% if work.year %}"isPartOf": {"@type":"Periodical","name":{{ work.journal | jsonify }}},{% endif %}
-  {% if page.abstract %}"abstract": {{ page.abstract | jsonify }},{% endif %}
-  "description": {{ work.summary | strip | jsonify }}
+  "abstract": {{ page.abstract | strip | jsonify }}
 }
 </script>

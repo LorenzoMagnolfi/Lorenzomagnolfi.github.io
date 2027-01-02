@@ -57,6 +57,11 @@ def check(root):
         page = Page(root / path)
         if path in papers:
             article = json.loads(page.structured[0])
+            assert len(article["abstract"].strip()) > 100, f"Missing abstract on {path}"
+            assert sum(tag == "h2" for tag, _ in page.tags) == 1, path
+            assert sum(a.get("class") == "paper-abstract" for _, a in page.tags) == 1, path
+            html = (root / path).read_text(encoding="utf-8")
+            assert "<h2>Abstract</h2>" in html and "<h2>Summary</h2>" not in html, path
             assert article["url"] in urls and article["url"].endswith("/" + path[:-10]), path
             meta = {a.get("name"): a.get("content") for tag, a in page.tags if tag == "meta"}
             assert article["headline"] == meta["citation_title"] and article["headline"], path
