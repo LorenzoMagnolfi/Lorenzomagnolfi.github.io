@@ -7,7 +7,6 @@ body {
   --muted: #606975;
   --green: #047857;
   --accent: #059669;
-  --rule: #004965;
   --hair: #e5e7eb;
   --serif: "Source Serif 4", Georgia, serif;
   --ui: "Inter", "Segoe UI", Arial, sans-serif;
@@ -140,7 +139,7 @@ button {
 h1 {
   font: 500 clamp(2.4375rem, 5.3vw, 3.75rem)/1.05 var(--title);
   letter-spacing: -0.047em;
-  color: var(--green);
+  color: var(--ink);
 }
 .role {
   margin-top: 10px;
@@ -212,7 +211,7 @@ h1 {
   flex-wrap: wrap;
 }
 .rule {
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 1px solid var(--ink);
   padding-bottom: 10px;
 }
 h2 {
