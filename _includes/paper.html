@@ -5,14 +5,14 @@
 <article class="paper{% if paper.year %} dated{% endif %}">
   {% if paper.year %}<span class="year">{{ paper.year }}</span>{% endif %}
   <div class="citation">
-    <h3>{% if title_url %}<a href="{{ title_url | relative_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+    <h3>{% if paper.slug %}<a href="{{ '/research/' | append: paper.slug | append: '/' | relative_url }}">{{ paper.title | escape }}</a>{% elsif title_url %}<a href="{{ title_url | relative_url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
     <p class="byline">With {% for author in paper.authors -%}
       {%- assign profile = site.data.coauthors[author] -%}
       {%- unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless -%}
       {%- if profile %}<a href="{{ profile | escape }}" target="_blank" rel="noopener">{{ author | escape }}</a>{% else %}{{ author | escape }}{% endif -%}
     {%- endfor %}</p>
     {% if paper.journal or paper.status %}
-      <p class="status">{{ paper.status }}{% if paper.journal %} <em>{{ paper.journal | escape }}</em>{% endif %}{% if paper.month %}, {{ paper.month }} {{ paper.year }}{% endif %}</p>
+      <p class="status">{{ paper.status }}{% if paper.journal %} {% if paper.article and paper.slug %}<a href="{{ paper.article | escape }}" target="_blank" rel="noopener">{% endif %}<em>{{ paper.journal | escape }}</em>{% if paper.article and paper.slug %}</a>{% endif %}{% endif %}{% if paper.month %}, {{ paper.month }} {{ paper.year }}{% endif %}</p>
     {% endif %}
     {% unless include.compact %}
       {% if paper.note %}<p class="status">{{ paper.note | escape }}</p>{% endif %}

@@ -1,0 +1,20 @@
+<meta name="citation_title" content="{{ work.title | escape }}">
+{% for author in page.citation_authors %}
+<meta name="citation_author" content="{{ author | escape }}">
+{% endfor %}
+<meta name="citation_publication_date" content="{{ page.citation_date }}">
+{% if work.year %}<meta name="citation_journal_title" content="{{ work.journal | escape }}">{% endif %}
+{% if source_url contains '.pdf' %}<meta name="citation_pdf_url" content="{{ source_url | absolute_url | escape }}">{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ work.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "datePublished": {{ iso_date | jsonify }},
+  "author": [{% for author in page.citation_authors %}{"@type":"Person","name":{{ author | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+  {% if work.year %}"isPartOf": {"@type":"Periodical","name":{{ work.journal | jsonify }}},{% endif %}
+  {% if page.abstract %}"abstract": {{ page.abstract | jsonify }},{% endif %}
+  "description": {{ work.summary | strip | jsonify }}
+}
+</script>

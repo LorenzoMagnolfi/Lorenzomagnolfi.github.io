@@ -4,6 +4,7 @@
   papers:
 
     - title: 'Estimation of Games under No Regret: Structural Econometrics for AI'
+      slug: structural-ai
       authors:
         - Niccolò Lomys
       featured: 3
@@ -21,13 +22,14 @@
         of these algorithms called no regret to estimate sellers’ costs in an online market for used smartphones.
 
     - title: 'Conduct and Scale Economies: Evaluating Tariffs in the US Automobile Market'
+      slug: conduct-and-scale
       authors:
         - Marco Duarte
         - Daniel Quint
         - Mikkel Sølvsten
         - Christopher Sullivan
       featured: 2
-      pdf: /files/papers/ConductAndScale_DMQSS_Mar2026.pdf
+      pdf: /files/papers/ConductAndScale.pdf
       status: Conditionally accepted at
       journal: American Economic Review
       summary: >-
@@ -38,6 +40,7 @@
         parts.
 
     - title: Testing Information Ordering for Strategic Agents
+      slug: information-ordering
       authors:
         - Sukjin Han
         - Hiroaki Kaido
@@ -53,12 +56,13 @@
         they observe some of these shocks.
 
     - title: 'Market Counterfactuals with Flexible Supply: An ML/AI Approach'
+      slug: market-counterfactuals
       authors:
         - Harold Chiang
         - Jack Collison
         - Christopher Sullivan
       featured: 1
-      pdf: /files/papers/MarketCounterfactuals_CCMS_Dec2026.pdf
+      pdf: /files/papers/MarketCounterfactuals.pdf
       links:
         - label: EC ’25 extended abstract
           url: https://dl.acm.org/doi/10.1145/3736252.3742649
@@ -70,6 +74,7 @@
         points, compared with 4.72 under Bertrand pricing with constant marginal costs.
 
     - title: 'Learning Firm Conduct: Pass-Through as a Foundation for Instrument Relevance'
+      slug: learning-firm-conduct
       authors:
         - Adam Dearing
         - Daniel Quint
@@ -91,6 +96,7 @@
         revenue-maximizing tax rates of 36% and 44%, respectively.
 
     - title: 'Explaining Delaware’s Dominance: Firm Heterogeneity and Demand for Legal Flexibility'
+      slug: delaware
       authors:
         - Ofer Eldar
       resource:
@@ -104,6 +110,7 @@
         share between 1980 and 2010.
 
     - title: 'Platform Switching Policies under Collusion: Unintended Consequences for Digital Platforms'
+      slug: platform-switching
       authors:
         - John Higgins
         - Daniel Quint
@@ -116,6 +123,7 @@
         competition. Under collusion, the same policy can reduce both buyer and seller surplus.
 
     - title: An Equilibrium Model of Rollover Lotteries
+      slug: rollover-lotteries
       authors:
         - Giovanni Compiani
         - Lones Smith
@@ -144,6 +152,7 @@
   papers:
 
     - title: The Competitive Conduct of Consumer Cooperatives
+      slug: consumer-cooperatives
       authors:
         - Marco Duarte
         - Camilla Roncoroni
@@ -164,6 +173,7 @@
         consumer welfare would yield gains comparable to Coop’s regulatory advantages.
 
     - title: Triplet Embeddings for Demand Estimation
+      slug: triplet-embeddings
       authors:
         - Jonathon McClure
         - Alan Sorensen
@@ -185,6 +195,7 @@
         almost twice as large for Cocoa Krispies.
 
     - title: Testing Firm Conduct
+      slug: testing-firm-conduct
       authors:
         - Marco Duarte
         - Mikkel Sølvsten
@@ -203,6 +214,7 @@
         model in which manufacturers set retail prices.
 
     - title: The Rise of Urgent Care Centers
+      slug: urgent-care
       authors:
         - Corina Mommaerts
         - Natalia Serna
@@ -221,6 +233,7 @@
         underserved populations.
 
     - title: Estimation of Discrete Games with Weak Assumptions on Information
+      slug: discrete-games
       authors:
         - Camilla Roncoroni
       article: https://academic.oup.com/restud/advance-article-abstract/doi/10.1093/restud/rdac058/6670639
@@ -240,6 +253,7 @@
         weaker assumptions, we cannot identify the sign of this effect for any of the three.
 
     - title: Differentiated-Products Cournot Attributes Higher Markups Than Bertrand-Nash
+      slug: cournot-markups
       authors:
         - Daniel Quint
         - Christopher Sullivan
@@ -258,6 +272,7 @@
         products, including the outside option, are gross substitutes.
 
     - title: A Comparison of Testing and Estimation of Firm Conduct
+      slug: testing-and-estimation
       authors:
         - Christopher Sullivan
       article: https://www.sciencedirect.com/science/article/pii/S0165176522000246
@@ -275,6 +290,7 @@
         candidate models approximate actual conduct.
 
     - title: Regulatory Competition and the Market for Corporate Law
+      slug: regulatory-competition
       authors:
         - Ofer Eldar
       article: https://www.aeaweb.org/articles?id=10.1257%2Fmic.20180056

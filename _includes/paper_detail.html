@@ -1,0 +1,22 @@
+<article class="prose paper-detail">
+  <p><a href="{{ '/research/' | relative_url }}#{% if work.year %}published-papers{% else %}working-papers{% endif %}">All research</a></p>
+  <h1>{{ work.title | escape }}</h1>
+  <p>{{ page.citation_authors | join: ', ' | escape }}</p>
+  <p class="status">
+    {% if work.year %}<em>{{ work.journal | escape }}</em>, {{ work.month }} {{ work.year }}
+    {% else %}Working paper · <time datetime="{{ iso_date }}">{{ page.display_date }}</time>
+    {% if work.status %} · {{ work.status | escape }} <em>{{ work.journal | escape }}</em>{% endif %}{% endif %}
+  </p>
+  <div class="paper-links">
+    {% if work.article %}<a href="{{ work.article | escape }}">Journal article</a>{% endif %}
+    <a href="{{ source_url | relative_url | escape }}">{{ work.resource.label | default: 'PDF' | escape }}</a>
+    {% for link in work.links %}<a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }}</a>{% endfor %}
+  </div>
+  <h2>Summary</h2>
+  <p>{{ work.summary | escape }}</p>
+  {% if page.abstract %}
+  <h2>{% if work.year %}Preprint abstract{% else %}Abstract{% endif %}</h2>
+  <p>{{ page.abstract | escape }}</p>
+  {% endif %}
+  {% if page.archive_url %}<p class="status">Earlier draft · <a href="{{ page.archive_url | relative_url }}">{{ page.archive_label }} (PDF)</a></p>{% endif %}
+</article>

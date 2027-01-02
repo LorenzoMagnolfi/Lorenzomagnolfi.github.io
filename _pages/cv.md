@@ -1,6 +1,7 @@
 ---
 layout: academic
 title: "CV"
+search_title: Lorenzo Magnolfi | Curriculum Vitae
 permalink: /cv/
 description: Curriculum vitae for Lorenzo Magnolfi, Associate Professor of Economics at The Ohio State University.
 redirect_from:

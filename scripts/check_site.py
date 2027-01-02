@@ -43,9 +43,26 @@ class Page(HTMLParser):
 
 
 def check(root):
-    for path in ["index.html", "research/index.html", "bio/index.html", "cv/index.html",
+    from xml.etree import ElementTree
+    from paper_aliases import ALIASES
+
+    papers = sorted(p.relative_to(root).as_posix() for p in root.glob("research/*/index.html"))
+    assert len(papers) >= 16, "Missing paper pages"
+    urls = {node.text for node in ElementTree.parse(root / "sitemap.xml").iterfind(".//{*}loc")}
+    for old, current in ALIASES.items():
+        data = (root / old).read_bytes()
+        assert data.startswith(b"%PDF") and data == (root / "files/papers" / current).read_bytes(), old
+    for path in papers + ["index.html", "research/index.html", "bio/index.html", "cv/index.html",
                  "sitemap/index.html", "privacy/index.html", "404.html"]:
         page = Page(root / path)
+        if path in papers:
+            article = json.loads(page.structured[0])
+            assert article["url"] in urls and article["url"].endswith("/" + path[:-10]), path
+            meta = {a.get("name"): a.get("content") for tag, a in page.tags if tag == "meta"}
+            assert article["headline"] == meta["citation_title"] and article["headline"], path
+            assert len(article["author"]) >= 2 and meta["citation_publication_date"], path
+            if "citation_pdf_url" in meta:
+                assert (root / urlsplit(meta["citation_pdf_url"]).path.lstrip("/")).is_file(), path
         ids = page.values("id")
         assert len(set(ids)) == len(ids), f"Duplicate ID on {path}"
         assert len([t for t, _ in page.tags if t == "h1"]) == 1, path
@@ -82,6 +99,7 @@ def check(root):
             fallbacks = sum(a.get("href") == "/research/" for a, _ in page.links)
             assert fallbacks == 1, "A paper link on the Bio page no longer matches research.yml"
         if path == "research/index.html":
+            assert {"/" + p[:-10] for p in papers} <= set(page.values("href")), "Unlinked paper"
             assert {"published-papers", "working-papers", "work-in-progress", "software"} <= set(ids)
             assert sum(t == "article" for t, _ in page.tags) >= 21, "Incomplete research list"
             targets = page.values("aria-controls")

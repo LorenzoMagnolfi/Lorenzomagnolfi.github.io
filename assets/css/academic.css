@@ -657,3 +657,22 @@ footer a {
     min-width: 44px;
   }
 }
+
+.paper-detail h1 {
+  font-size: clamp(1.75rem, 4vw, 2.65rem);
+  line-height: 1.15;
+  margin: 1.2rem 0 0.85rem;
+  overflow-wrap: anywhere;
+}
+.paper-detail h2 {
+  margin: 1.6rem 0 0.55rem;
+  font-size: 1.45rem;
+}
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  margin: 1.25rem 0;
+  padding: 0.9rem 0;
+  border-block: 1px solid var(--rule);
+}

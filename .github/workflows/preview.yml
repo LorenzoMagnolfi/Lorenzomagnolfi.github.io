@@ -22,6 +22,8 @@ jobs:
         run: bundle exec jekyll build --baseurl ""
         env:
           JEKYLL_ENV: preview
+      - name: Restore legacy PDF links
+        run: python3 scripts/paper_aliases.py _site
       - name: Check the rendered pages
         run: python3 scripts/check_site.py _site
       - uses: actions/upload-artifact@v4
@@ -32,6 +34,9 @@ jobs:
           path: |
             _site/index.html
             _site/research/index.html
+            _site/research/*/index.html
+            _site/files/papers/archive/*.pdf
+            _site/s/*.pdf
             _site/bio/index.html
             _site/cv/index.html
             _site/sitemap/index.html
